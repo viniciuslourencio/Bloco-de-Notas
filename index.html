@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f0">
+    <title>Repositórios para depois</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Repositórios para depois, início">
+          <span class="brand-mark" aria-hidden="true">⌘</span>
+          <span>meu caderno</span>
+        </a>
+        <span class="local-badge"><span aria-hidden="true"></span> salvo neste dispositivo</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">IDEIAS BOAS NÃO SE PERDEM</p>
+        <h1 id="page-title">Repositórios<br><span>para depois.</span></h1>
+        <p class="intro-copy">Guarde projetos que chamaram sua atenção.<br>As melhores descobertas merecem uma segunda olhada.</p>
+      </section>
+
+      <section class="workspace" aria-label="Caderno de repositórios">
+        <form class="entry-form" id="repository-form">
+          <div class="form-heading">
+            <div>
+              <p class="eyebrow">ADICIONAR À LISTA</p>
+              <h2>O que você encontrou?</h2>
+            </div>
+            <span class="form-sparkle" aria-hidden="true">✳</span>
+          </div>
+          <label for="repository-name">Nome do repositório</label>
+          <input id="repository-name" name="name" type="text" placeholder="ex. um projeto incrível" maxlength="100" required>
+          <label for="repository-url">Link do repositório</label>
+          <input id="repository-url" name="url" type="url" placeholder="https://github.com/..." required>
+          <label for="repository-note">Por que quer guardar? <span>(opcional)</span></label>
+          <textarea id="repository-note" name="note" rows="3" maxlength="1000" placeholder="Uma ideia, ferramenta ou detalhe para lembrar..."></textarea>
+          <button class="save-button" type="submit"><span aria-hidden="true">＋</span> Guardar repositório</button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <section class="saved-section" aria-labelledby="saved-title">
+          <div class="list-heading">
+            <div>
+              <p class="eyebrow">SUA COLEÇÃO</p>
+              <h2 id="saved-title">Para explorar <span class="count" id="repository-count">0</span></h2>
+            </div>
+            <label class="search-box">
+              <span class="visually-hidden">Buscar nos repositórios salvos</span>
+              <span aria-hidden="true">⌕</span>
+              <input id="search-input" type="search" placeholder="Buscar...">
+            </label>
+          </div>
+          <div id="repository-list" class="repository-list" aria-live="polite"></div>
+        </section>
+      </section>
+      <footer>Um espaço pequeno para ideias que podem virar algo grande.</footer>
+    </main>
+  </body>
+</html>
